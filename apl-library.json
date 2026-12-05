@@ -1,0 +1,20 @@
+{
+  "name": "django_zen_queries",
+  "package": "django-zen-queries",
+  "version": "1.0.0",
+  "title": "مكتبة django_zen_queries — مكتبة zen_queries للغة APL للغة APL",
+  "description": "مكتبة zen_queries للغة APL. كلمات عربية للغة APL تلف حزمة zen_queries.",
+  "entry": "django_zen_queries_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-zen-queries"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_zen_queries"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_zen_queries"
+}
