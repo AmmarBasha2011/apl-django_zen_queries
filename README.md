@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة django_zen_queries للغة APL
 
 مكتبة zen_queries للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zen_queries`.
